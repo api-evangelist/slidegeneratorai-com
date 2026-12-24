@@ -1,0 +1,31 @@
+aid: slidegeneratorai-com
+name: slidegeneratorai.com
+description: 'slidegeneratorai.com is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/slidegeneratorai-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://slidegeneratorai.com
+- type: Documentation
+  url: https://slidegeneratorai.com/llms.txt
+x-submission-notes: 'OWNER SUBMISSION. AI Presentation Maker, Editable PPTX | SlideGeneratorAI.com. Free
+  AI presentation maker: turn a topic, notes, a PDF or a web page into an editable deck with speaker notes
+  and download a native PowerPoint .pptx file. Switch language Get Started 97 free credits after email
+  verification: one Standard deck of up to 12 slides · no card'
+x-submission-probe: 2026-12-24 root 200, invented path 404; docs-given 200 text/plain 11865; /llms.txt
+  200 text/plain 11865; /mcp 405  0
